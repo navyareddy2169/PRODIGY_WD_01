@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Nova | Responsive Landing Page</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">Nova<span>.</span></a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <a href="#contact" class="btn nav-cta">Get Started</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-content" data-animate>
+      <p class="eyebrow">Welcome to the future</p>
+      <h1>Build faster. <br> Launch <span class="highlight">smarter.</span></h1>
+      <p class="hero-text">
+        Nova helps you design, develop and deploy stunning responsive websites
+        without the headache. Clean code, modern design, zero compromises.
+      </p>
+      <div class="hero-buttons">
+        <a href="#services" class="btn btn-primary">Explore Services</a>
+        <a href="#about" class="btn btn-outline">Learn More</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <h3 data-count="120">0</h3>
+          <p>Projects Done</p>
+        </div>
+        <div class="stat">
+          <h3 data-count="48">0</h3>
+          <p>Happy Clients</p>
+        </div>
+        <div class="stat">
+          <h3 data-count="15">0</h3>
+          <p>Team Experts</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="features" id="features">
+    <div class="section-heading" data-animate>
+      <p class="eyebrow center">Why choose us</p>
+      <h2>Everything you need, built in</h2>
+      <p class="section-sub">A complete toolkit designed to help you ship your ideas quickly and confidently.</p>
+    </div>
+
+    <div class="feature-grid">
+      <div class="feature-card" data-animate>
+        <div class="icon-box">⚡</div>
+        <h3>Lightning Fast</h3>
+        <p>Optimized code and assets ensure your site loads instantly on any device or network.</p>
+      </div>
+      <div class="feature-card" data-animate>
+        <div class="icon-box">📱</div>
+        <h3>Fully Responsive</h3>
+        <p>Looks perfect on mobile, tablet and desktop — no compromises on any screen size.</p>
+      </div>
+      <div class="feature-card" data-animate>
+        <div class="icon-box">🎨</div>
+        <h3>Modern Design</h3>
+        <p>Clean, minimal layouts with smooth animations that feel premium and professional.</p>
+      </div>
+      <div class="feature-card" data-animate>
+        <div class="icon-box">🔒</div>
+        <h3>Secure by Default</h3>
+        <p>Best practices baked in from the start, so your users' data stays protected.</p>
+      </div>
+      <div class="feature-card" data-animate>
+        <div class="icon-box">🛠️</div>
+        <h3>Easy to Customize</h3>
+        <p>Well-structured HTML, CSS and JS so you can tweak anything without breaking things.</p>
+      </div>
+      <div class="feature-card" data-animate>
+        <div class="icon-box">💬</div>
+        <h3>24/7 Support</h3>
+        <p>Our team is always available to help you solve problems and ship faster.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="about-image" data-animate>
+      <div class="about-shape"></div>
+    </div>
+    <div class="about-content" data-animate>
+      <p class="eyebrow">About Nova</p>
+      <h2>We craft digital experiences that grow businesses</h2>
+      <p>
+        Nova is a small team of designers and developers obsessed with clean code
+        and thoughtful design. We believe great websites shouldn't be complicated
+        to build or maintain.
+      </p>
+      <ul class="about-list">
+        <li>✔ Clean & semantic code structure</li>
+        <li>✔ Pixel-perfect responsive layouts</li>
+        <li>✔ Performance-first development</li>
+        <li>✔ Ongoing support after launch</li>
+      </ul>
+      <a href="#contact" class="btn btn-primary">Work With Us</a>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services" id="services">
+    <div class="section-heading" data-animate>
+      <p class="eyebrow center">What we offer</p>
+      <h2>Our Services</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card" data-animate>
+        <h3>Web Design</h3>
+        <p>Beautiful, user-focused interfaces tailored to your brand identity.</p>
+      </div>
+      <div class="service-card" data-animate>
+        <h3>Web Development</h3>
+        <p>Robust front-end and back-end development using modern frameworks.</p>
+      </div>
+      <div class="service-card" data-animate>
+        <h3>SEO Optimization</h3>
+        <p>Get discovered with technical SEO best practices built into every project.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section class="pricing" id="pricing">
+    <div class="section-heading" data-animate>
+      <p class="eyebrow center">Pricing plans</p>
+      <h2>Simple, transparent pricing</h2>
+    </div>
+    <div class="pricing-grid">
+      <div class="price-card" data-animate>
+        <h3>Starter</h3>
+        <p class="price">₹4,999<span>/project</span></p>
+        <ul>
+          <li>1 Landing Page</li>
+          <li>Responsive Design</li>
+          <li>Basic SEO</li>
+          <li>7 Days Support</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Choose Plan</a>
+      </div>
+      <div class="price-card featured" data-animate>
+        <p class="badge">Most Popular</p>
+        <h3>Professional</h3>
+        <p class="price">₹12,999<span>/project</span></p>
+        <ul>
+          <li>Up to 5 Pages</li>
+          <li>Fully Responsive</li>
+          <li>Advanced SEO</li>
+          <li>30 Days Support</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Choose Plan</a>
+      </div>
+      <div class="price-card" data-animate>
+        <h3>Enterprise</h3>
+        <p class="price">₹24,999<span>/project</span></p>
+        <ul>
+          <li>Unlimited Pages</li>
+          <li>Custom Backend</li>
+          <li>Priority SEO</li>
+          <li>90 Days Support</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Choose Plan</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="contact-box" data-animate>
+      <h2>Let's build something great together</h2>
+      <p>Have a project in mind? Send us a message and we'll get back to you within 24 hours.</p>
+      <form id="contactForm" class="contact-form">
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+        </div>
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-msg" id="formMsg"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div>
+        <a href="#home" class="logo">Nova<span>.</span></a>
+        <p>Building modern, responsive websites that help your business grow.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+      </div>
+      <div class="footer-links">
+        <h4>Follow Us</h4>
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+      </div>
+    </div>
+    <p class="footer-bottom">© 2026 Nova. All rights reserved. Built for placement portfolio.</p>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
